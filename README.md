@@ -115,4 +115,4 @@ flowchart LR
 
 ---
 
-*Author: [Dhanush Kumar](https://github.com/Dhanush-coder-ux) · Portfolio: [port-folio-three-ashy.vercel.app](https://port-folio-three-ashy.vercel.app)*
+*Author: [Dhanush Kumar](https://github.com/Dhanush-coder-ux)*
